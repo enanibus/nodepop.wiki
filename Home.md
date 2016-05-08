@@ -26,7 +26,15 @@ Esta API proporciona servicios a una app (API) de venta de artículos de segunda
 ## Acceso
 - Todo el acceso al API se realiza sobre HTTP, sobre la url http://localhost:3000
 - Todos los datos son enviados y recibidos en formato JSON
+	HTTP/1.1 200 OK
+	X-Powered-By: Express
+	-Type: application/json; charset=utf-8
+	Content-Length: 934
+	ETag: W/"3a6-ko5GIg+wo2PMZAVYr3VyiQ"
+	Date: Sun, 08 May 2016 20:05:02 GMT
+	Connection: keep-alive
 
+	{"success":true,"total":5,"rows":
     
 
 ## Parámetros

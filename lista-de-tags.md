@@ -3,7 +3,7 @@
 ###lista de tags
 
 ####Objetivo
-- Devuelve una lista con todos los tags que pueden identificar a un producto anunciado. 
+- Devuelve una lista con todos los tags (categorías) que pueden identificar a un producto anunciado. 
 
 #### URL 
 /api/v1/tags

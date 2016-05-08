@@ -24,7 +24,11 @@ Esta API proporciona servicios a una app (API) de venta de artículos de segunda
 - [**Lista de tags existentes** (categorías de anuncios)](https://github.com/enanibus/nodepop/wiki/lista-de-tags)
 
 ## Acceso
-idiomas
+- Todo el acceso al API se realiza sobre HTTP, sobre la url http://localhost:3000
+- Todos los datos son enviados y recibidos en formato JSON
+
+    
+
 ## Parámetros
 ## Endpoint
 ## Errores

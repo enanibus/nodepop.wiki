@@ -8,7 +8,7 @@ Esta API proporciona servicios a una app (API) de venta de artículos de segunda
 
 ## Servicios proporcionados
 - [**Registro** (nombre, email, contraseña)](https://github.com/enanibus/nodepop/wiki/registro)
-- **Autenticación** (email, contraseña)
+- [**Autenticación** (email, contraseña)](https://github.com/enanibus/nodepop/wiki/autenticaci%C3%B3n)
 - **Lista de anuncios** (paginada, con filtros de búsqueda)
 - **Guardar token de push** (para notificaciones push)
 - **Lista de tags existentes** (categorías de anuncios)

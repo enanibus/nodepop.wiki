@@ -24,7 +24,7 @@ http://localhost:3000/api/v1/usuarios/authenticate
 ```javascript
 {
   "success": true,
-    "token": 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU3MmI4YmQyMTU2OWQ5NTEwZjJlNzRiYyIsImlhdCI6MTQ2MjQ4NTExNSwiZXhwIjoxNDYyNjU3OTE1fQ.iufiJOS_s0QSbCOdRQN8q57PZ5OPn1rJdGUKti5meSc'
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU3MmZiOWNjOTg2ODRiOGM5MGViNzA3OSIsImlhdCI6MTQ2Mjc0NjI2MiwiZXhwIjoxNDYyOTE5MDYyfQ.C0CgDWMWqCq2zfENwCUKGrBUC9KjLHflIVyiScYKjfk"
 }
 ```
 

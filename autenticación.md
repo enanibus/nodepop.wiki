@@ -22,8 +22,8 @@ POST
 ```javascript
 {
   "success": true,
-  "response": {
-    token: "eyJhbGciOiJI......4zRb6w3-hI7aM"
+  "message": {
+    token: "token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU3MmI4YmQyMTU2OWQ5NTEwZjJlNzRiYyIsImlhdCI6MTQ2MjQ4NTExNSwiZXhwIjoxNDYyNjU3OTE1fQ.iufiJOS_s0QSbCOdRQN8q57PZ5OPn1rJdGUKti5meSc'"
   }
 }
 ```

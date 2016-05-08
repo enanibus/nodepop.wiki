@@ -59,7 +59,7 @@ Se puede acceder con el método GET a la url `http://localhost:3000` para obtene
 
 ## Autenticación
 - Se realiza con `JSON Web Token`.
-   `http://localhost:3000/api/v1/usuarios/authenticate&lang=es&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.dwqLO`
+`http://localhost:3000/api/v1/usuarios/authenticate&lang=es&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.dwqLO`
 
 ## Paginación
 - Si no se especifica un límite de recursos en las consultas, se establece en 20 el número máximo de recursos devueltos.

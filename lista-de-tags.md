@@ -14,7 +14,9 @@ GET
 ####Parámetros
 
 ####Ejemplo
-`http://localhost:3000/api/v1/tags`
+```
+http://localhost:3000/api/v1/tags
+```
 
 ```javascript
 {

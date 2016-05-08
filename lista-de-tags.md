@@ -14,5 +14,18 @@ GET
 ####Parámetros
 
 ####Ejemplo
+`http://localhost:3000/api/v1/tags`
+
+```javascript
+{
+  "success": true,
+  "rows": [
+    "work",
+    "lifestyle",
+    "motor",
+    "mobile"
+  ]
+}
+```
 
 ####Observaciones

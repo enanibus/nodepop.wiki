@@ -65,7 +65,7 @@ Se puede acceder con el método GET a la url `http://localhost:3000` para obtene
 - Si no se especifica un límite de recursos en las consultas, se establece en 20 el número máximo de recursos devueltos.
 - Con un parámetro opcional, se puede solicitar obtener en la respuesta el número total de recursos que existen en el sistema.
 
-    `http://localhost:3000/api/v1/anuncios?precio=50-&includeTotal=true&token=eyJhbGciOiJIUzI1NiIsInRIsInR5cCI6I`
+    `http://localhost:3000/api/v1/anuncios?precio=50-&includeTotal=true&token=eyJhbGciOiJIU`
 
 ## Límites de acceso
 En esta versión no se especifican límites de peticiones al API.

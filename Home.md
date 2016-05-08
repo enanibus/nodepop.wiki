@@ -6,6 +6,16 @@ Esta API proporciona servicios a una app (API) de venta de artículos de segunda
 
 0.0.1 Estable
 
+### Características
+
+- Esta API solo devuelve anuncios a usuarios registrados.
+- El API guarda todos los tokens de push, para poder enviar notificaciones a todos los usuarios de la app
+(anónimos o registrados), o a un usuario registrado concreto usando su ID.
+- Esta versión solamente solamente registra token de push de los sistemas de Google (GCM) o Apple (APNS).
+- El acceso al API se hace con autenticación, usando JWT (JSON Web Token).
+- El API será utilizado especificando el idioma del usuario en cada petición. No obstante, lo único que el API devolverá traducido al lenguaje del usuario son los mensajes de error 
+- Los tags identificativos del tipo de anuncio se tratarán siempre en inglés, no se traducen.
+
 ## Servicios proporcionados
 - [**Registro** (nombre, email, contraseña)](https://github.com/enanibus/nodepop/wiki/registro)
 - [**Autenticación** (email, contraseña)](https://github.com/enanibus/nodepop/wiki/autenticaci%C3%B3n)
@@ -14,6 +24,7 @@ Esta API proporciona servicios a una app (API) de venta de artículos de segunda
 - **Lista de tags existentes** (categorías de anuncios)
 
 ## Acceso
+idiomas
 ## Parámetros
 ## Endpoint
 ## Errores

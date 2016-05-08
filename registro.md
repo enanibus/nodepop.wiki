@@ -12,9 +12,10 @@
 POST
 
 ####Parámetros
-- **nombre** : Nombre de usuario (requerido)
-- **email**: Correo electrónico del usuario (requerido)
-- **clave**: Clave del usuario (requerido)
+- **nombre** : obligatorio
+- **email**: obligatorio
+- **clave**: obligatorio
+
 ####Ejemplo
 
 `http://localhost:3000/api/v1/usuarios/registro?lang=es`

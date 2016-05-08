@@ -23,6 +23,6 @@ POST
 {
   "success": true,
     "token": 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU3MmI4YmQyMTU2OWQ5NTEwZjJlNzRiYyIsImlhdCI6MTQ2MjQ4NTExNSwiZXhwIjoxNDYyNjU3OTE1fQ.iufiJOS_s0QSbCOdRQN8q57PZ5OPn1rJdGUKti5meSc'"
-
+}
 ```
 ####Observaciones

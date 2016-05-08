@@ -18,7 +18,9 @@ POST
 
 ####Ejemplo
 
-`http://localhost:3000/api/v1/usuarios/registro?lang=es`
+```
+http://localhost:3000/api/v1/usuarios/registro?lang=es
+```
 
 ```javascript
 {

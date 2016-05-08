@@ -13,6 +13,20 @@ GET
 
 ####Parámetros
 
+- **token**: obligatorio
+- **start**: opcional, por defecto 0
+- **limit**: opcional, por defecto null; si no se espcifica, el API devuelve 20 ítems en cada llamada
+- **sort**: `sort=precio`, por ejemplo, devuelve la lista ordenada por precio
+- **venta**: true/false, opcional
+- **precio**: opcional,
+    - `precio=10-50`: Anuncios con el precio >= 10 y <= 50
+    - `precio=10-`: Anuncios con el precio >= 10
+    - `precio=10`: Anuncios con el precio = 10
+    - `precio=-50`: Anuncios con el precio <= 50
+- **nombre**: filtro de productos por nombre , opcional. El texto coincidirá con el inicio del nombre de producto.
+- **tag**: opcional,  `tag=mobile` devuelve todos los anuncios que contengan dicha etiqueta
+- **includeTotal**: opcional, proporciona todos los registros de la colección que cumplan el criterio de entrada. Si no se especifica limite, devolvería en salida un atributo adicional `total` con el número de registros totales.
+
 ####Ejemplo
 ```
 http://localhost:3000/api/v1/anuncios?precio=50-&includeTotal=true&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU3MmNmZTg2Zjc0ZmExMDMyZWYxZTNlMyIsImlhdCI6MTQ2MjU2OTQwMiwiZXhwIjoxNDYyNzQyMjAyfQ.97Dwm8BOVWBg_Rm-CYOvG2D_yKI0N1LFABSe0kCO5vM

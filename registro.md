@@ -2,11 +2,14 @@
 
 ###registro
 
+####Objetivo
+- Crear un nuevo usuario en el sistema para poder utilizar los servicios del API
+
 #### URL 
 /api/v1/usuarios/registro
 
-####Objetivo
-- Crear un nuevo usuario en el sistema para poder utilizar los servicios del API
+#### Método
+POST
 
 ####Parámetros
 

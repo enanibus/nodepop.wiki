@@ -17,7 +17,9 @@ POST
 
 ####Ejemplo
 
-`http://localhost:3000/api/v1/usuarios/authenticate`
+```
+http://localhost:3000/api/v1/usuarios/authenticate
+```
 
 ```javascript
 {
